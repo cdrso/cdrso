@@ -1,4 +1,6 @@
-## Hi there 👋
+## Systems Software Engineer
+
+I develop real-time software for aerospace systems. Independently, I enjoy low-level systems programming, performance engineering, low-latency distributed systems, and type-driven declarative programming, primarily in Rust.
 
 <!--
 **cdrso/cdrso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
